@@ -410,7 +410,8 @@ div#social{
 #product .deliverables p.invalid,
 #product .deliverables a.invalid,
 #social .social-links p.invalid,
-#social .social-links a.invalid{
+#social .social-links a.invalid,
+#contact .forms a.invalid{
   color: #777;
   font-style: italic;
   text-decoration: line-through;
@@ -463,6 +464,12 @@ div#contact{
   border-color: #666;
   transform: translateY(-3px); /* 浮き上がる動き */
   box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.btn-luxury-matte.invalid:hover {
+  background-color: #1a1a1a;
+  border-color: #333;
+  transform: none;
+  box-shadow: none;
 }
 
 /* FOOTER */
